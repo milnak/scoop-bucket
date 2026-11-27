@@ -1,10 +1,10 @@
 {
-    "version": "3.3.0",
+    "version": "3.5.0",
     "description": "Instantly view, merge, and adjust PDFs.",
     "homepage": "https://stirlingpdf.com",
     "license": "MIT",
-    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.3.0/Stirling-PDF.jar",
-    "hash": "ad45fac71595624fe6c212083ab9cbbb59477c71db156ecae2da30ffdaa870c5",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF.jar",
+    "hash": "53e2cd9fd3b8b8beaaab7e6c2c929c80f6f355326418e6703790ed412e2afca9",
     "persist": [
         "configs",
         "customFiles",
