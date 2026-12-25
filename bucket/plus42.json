@@ -1,10 +1,10 @@
 {
-    "version": "1.5.5",
+    "version": "1.5.7",
     "description": "advanced scientific programmable calculator, based on the HP-42S scientific programmable RPN calculator",
     "homepage": "https://thomasokken.com/plus42/",
     "license": "Freeware",
     "url": "https://thomasokken.com/plus42/download/Plus42Windows.zip",
-    "hash": "6ff49ebf937fea9bf13cd127d159ce461d1a154745b514b360fbb4b86833ad95",
+    "hash": "58c99b48e452111c2ee6a278aecdf224ae8722a71803ccabfebe3dd8536ccbba",
     "extract_dir": "Plus42Windows",
     "persist": [
         "state.bin",
